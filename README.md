@@ -9,7 +9,7 @@
   <a href="mailto:hilman.project.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work-2ea44f?style=flat" alt="Open to Work">
   <img src="https://img.shields.io/badge/Location-Jember%2C%20Indonesia-0969da?style=flat&logo=googlemaps&logoColor=white" alt="Location">
-  <a href="https://github.com/hilman-devop"><img src="https://img.shields.io/badge/GitHub-22%20repo%20publik-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/hilman-devop"><img src="https://img.shields.io/badge/GitHub-26%20repo%20publik-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://hilman-alpha.vercel.app"><img src="https://img.shields.io/badge/Portofolio-hilman--alpha.vercel.app-0d9488?style=flat&logo=vercel&logoColor=white" alt="Portfolio"></a>
 </p>
 
